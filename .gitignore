@@ -1,0 +1,18 @@
+# Signing keys - NEVER commit. Keep a private backup; updates need the same key.
+*.keystore
+*.jks
+keystore.properties
+
+# Build outputs
+build/
+.gradle/
+*.apk
+*.idsig
+*.aab
+
+# Local config
+local.properties
+
+# IDE
+.idea/
+*.iml
